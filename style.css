@@ -1,0 +1,68 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  margin-top: 10px;
+}
+
+.logo {
+  width: 206px;
+  margin-bottom: 10px; /* قللت المسافة */
+}
+
+p {
+  font-weight: bold;
+  font-size: 13.5px;
+  margin: 10px 0; /* قللت المسافة */
+}
+
+.input-group {
+  display: inline-flex;
+  align-items: stretch;
+    margin: 10px 0; /* قللت المسافة */
+}
+
+.input-group input {
+  padding: 6px;
+  width: 400px;
+  font-size: 12px;
+  border: 1px solid #a1a1a1;
+  border-right: none; /* يشيل الخط الفاصل */
+  border-radius: 4px 0 0 4px;
+  outline: none;
+}
+
+.input-group button {
+  padding: 6px 10px;
+  background: #007bff;
+  color: #fff;
+  border: 1px solid #007bff;
+  border-left: none; /* مهم عشان يشيل الخط الزيادة */
+  font-size: 12px;
+  cursor: pointer;
+  border-radius: 0 4px 4px 0;
+}
+
+.input-group button:hover {
+  background: #0056b3;
+}
+input:focus {
+  outline: none; /* يشيل الافتراضي */
+  border: 2px solid #000000; /* يدي لون واضح */
+
+}
+
+
+
+
+
+
+#result {
+  margin-top: 8px; /* المسافة تحت */
+  font-size: 13px;
+  font-weight: bold;
+}

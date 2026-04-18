@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GoFit Authentication</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <img src="logo.png" alt="GoFit Logo" class="logo">
+
+
+    <p>Please enter the serial code on the back of the package to verify its authenticity</p>
+
+   
+
+    <!-- مكان النتيجة -->
+
+  <div class="input-group">
+  <input type="text" id="serial" placeholder="XXYYZZ">
+  <button onclick="checkCode()">Check</button>
+</div>
+<p id="result"></p>
+
+<script>
+  function checkCode() {
+    let codeInput = document.getElementById("serial");
+    let code = codeInput.value.trim();
+    let result = document.getElementById("result");
+
+    // regex: 9 حروف أو أرقام
+    let regex = /^[A-Z]{9}$/;
+
+    if (code === "") {
+
+  result.style.color = "orange";
+  codeInput.focus(); // يحدد المربع
+  return false;
+}
+
+    if (regex.test(code)) {
+      result.innerHTML = "✅ تم العثور علي الكود الملطوب الكود صحيح - We have successfully found your scratch code, no need to contact our support team";
+      result.style.color = "green";
+      codeInput.style.border = "2px solid green";
+    } else {
+      result.innerHTML =
+        " لم يتم العثور علي الكود المطلوب - We could not find your scratch code, please contact our support team";
+      result.style.color = "red";
+      codeInput.style.border = "2px solid red";
+    }
+
+    return false; // يمنع الريفريش
+  }
+</script>
+
+</body>
+</html>
